@@ -390,21 +390,27 @@
     border-radius: 2px;
   }
 
-  .education-timeline {
-    position: relative;
-    max-width: 800px;
-    margin: 0 auto;
+  #education h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    margin: 0.5rem auto;
+    background: #d4af37;
+    border-radius: 2px;
   }
 
-  .education-timeline::after {
-    content: '';
-    position: absolute;
-    width: 3px;
-    background: #d4af37;
-    top: 0;
-    bottom: 0;
-    left: 50%;
-    margin-left: -1.5px;
+  .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  }
+
+  .card i {
+    color: #d4af37;
   }
 
   .timeline-item {
@@ -564,29 +570,14 @@
       background: #1e1e24;
     }
 
-    .achievements-content {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 2rem;
-      margin-top: 2rem;
-    }
-
     .achievement-card {
-      background: #f7f7f2;
+      background: #fff;
       padding: 2rem;
-      border-radius: 1rem;
+      border-radius: 0.75rem;
       text-align: center;
-      border: 1px solid #ddd;
-      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      border: 1px solid #dee2e6;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
       transition: all 0.3s ease;
-      cursor: pointer;
-      transform: scale(0.9);
-      opacity: 0;
-    }
-
-    .achievement-card.animate {
-      transform: scale(1);
-      opacity: 1;
     }
 
     .achievement-card:hover {
@@ -910,34 +901,47 @@
   </div>
 </section>
 
-  <section class="education" id="education">
-    <div class="education-container">
-      <h2>Education</h2>
-      <div class="education-timeline">
-        <div class="timeline-item left">
-          <div class="timeline-content">
-            <h3>Bachelor of Science in Information Technology</h3>
-            <h4>Pilar College of Zamboanga City Inc.</h4>
-            <p class="year">2022 - Present (3rd Year)</p>
+<section id="education" class="education py-5 bg-white">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-semibold">Education</h2>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100 text-center">
+          <div class="card-body">
+            <i class="ph-bold ph-graduation-cap text-warning fs-1 mb-3"></i>
+            <h5 class="card-title fw-bold">Bachelor of Science in Information Technology</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Pilar College of Zamboanga City Inc.</h6>
+            <p class="card-text fst-italic text-secondary">2022 – Present (3rd Year)</p>
           </div>
         </div>
-        <div class="timeline-item right">
-          <div class="timeline-content">
-            <h3>Senior High School</h3>
-            <h4>Baliwasan Senior High School- SA</h4>
-            <p class="year">2020 - 2022</p>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100 text-center">
+          <div class="card-body">
+            <i class="ph-bold ph-books text-warning fs-1 mb-3"></i>
+            <h5 class="card-title fw-bold">Senior High School (STEM Strand)</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Baliwasan Senior HIgh School- Stand Alone</h6>
+            <p class="card-text fst-italic text-secondary">2020 – 2022</p>
           </div>
         </div>
-        <div class="timeline-item left">
-          <div class="timeline-content">
-            <h3>Junior High School</h3>
-            <h4>Zamboanga National High School West</h4>
-            <p class="year">2016 - 2020</p>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100 text-center">
+          <div class="card-body">
+            <i class="ph-bold ph-pencil-simple-line text-warning fs-1 mb-3"></i>
+            <h5 class="card-title fw-bold">High School (STEM Class)</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Zamboanga National High West</h6>
+            <p class="card-text fst-italic text-secondary">2016 – 2020</p>
           </div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
 
   <section class="skills" id="skills">
     <div class="skills-container">
@@ -967,23 +971,40 @@
     </div>
   </section>
 
-  <section class="achievements" id="achievements">
-    <div class="achievements-container">
-      <h2>Achievements</h2>
-      <div class="achievements-content">
-        <div class="achievement-card">
-          <i class="ph-bold ph-graduation-cap"></i>
-          <h3>Consistent Honor Student</h3>
-          <p>Maintained academic excellence from Junior High School through Senior High School, demonstrating dedication to learning and consistent performance.</p>
+<section id="achievements" class="achievements py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-semibold mb-5">Achievements</h2>
+
+    <div class="row g-4 justify-content-center">
+  
+      <div class="col-md-5">
+        <div class="card border-0 shadow-sm h-100">
+          <div class="card-body text-center">
+            <i class="ph-bold ph-graduation-cap fs-1 text-warning mb-3"></i>
+            <h5 class="card-title fw-bold">Consistent Honor Student</h5>
+            <p class="card-text text-muted">
+              Maintained academic excellence from Junior High School through Senior High School, 
+              demonstrating dedication to learning and consistent performance.
+            </p>
+          </div>
         </div>
-        <div class="achievement-card">
-          <i class="ph-bold ph-star"></i>
-          <h3>Dean's Lister</h3>
-          <p>Achieved Dean's List recognition in college for outstanding academic performance, showcasing commitment to excellence in Information Technology studies.</p>
+      </div>
+
+      <div class="col-md-5">
+        <div class="card border-0 shadow-sm h-100">
+          <div class="card-body text-center">
+            <i class="ph-bold ph-star fs-1 text-warning mb-3"></i>
+            <h5 class="card-title fw-bold">Dean's Lister</h5>
+            <p class="card-text text-muted">
+              Achieved Dean's List recognition in college for outstanding academic performance, 
+              showcasing commitment to excellence in Information Technology studies.
+            </p>
+          </div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
   <section class="projects" id="projects">
   <div class="projects-container">
@@ -1246,9 +1267,9 @@
 
     document.getElementById('profileImg').addEventListener('click', () => {
       const messages = [
-        "Hi there! 👋 Thanks for checking out my portfolio!",
-        "I'm passionate about creating beautiful user experiences! ✨",
-        "Let's create something amazing together! 🚀"
+        "Hi there!  Thanks for checking out my portfolio!",
+        "I'm passionate about creating beautiful user experiences! ",
+        "Let's create something amazing together! "
       ];
       const randomMessage = messages[Math.floor(Math.random() * messages.length)];
       showNotification(randomMessage);
